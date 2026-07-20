@@ -1,0 +1,10 @@
+/*! mobile  */
+
+@media (max-width: 768px) {
+    .right-nav .hidden-i{
+        display: none;
+    }
+    .right-nav .btn-style .hidden-contact{
+        display: none;
+    }
+}
